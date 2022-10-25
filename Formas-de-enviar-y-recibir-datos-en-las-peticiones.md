@@ -1,3 +1,7 @@
+### Tabla de peticiones
+
+En la siguiente tabla podemos apreciar como enviar y recibir peticiones al Api C13 App:
+
 <html>
 <body>
 <!--StartFragment-->
