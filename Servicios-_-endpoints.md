@@ -3,7 +3,7 @@
 N° | Servicio | Ruta | Verbo | Parámetro | Consultas (con * son obligatorias) | Cuerpo
 -- | -- | -- | -- | -- | -- | --
 1 | getUsers | `/` | GET |   | `from=0` `lot=10` |  
-2 | getDeletedUsers | `/` | GET |   | `*status=false` `from=0` `lot=10` |  
+2 | getDeletedUsers | `/` | GET |   | *`status=false` `from=0` `lot=10` |  
 3 | getUsersByRole | `/role` | GET | `role ` | `from=0` `lot=10` |  
 4 | getUsersByCareer | `/career` | GET | `career` | `from=0` `lot=10` |  
 5 | getUsersByCourse | `/course` | GET | `course ` | `from=0` `lot=10` |  
